@@ -2,16 +2,18 @@ Welcome to the CS317_2016_base wiki!
 
 This fork from the original code is the project that is being optimized by the students that overlap with AI.  
 
-The contributors to this project are:
-Eric Hsu
-Richie Farman
-Cooper Lazar
-
+The contributors to this project are:  
+* Eric Hsu  
+* Richie Farman
+* Cooper Lazar  
+  
+Code provided by John Stratton as a part of CS 317  
+  
 Across this project, there are multiple checkpoints that will be used for evaluation, as listed below:  
 
 ***
 
-## Checkpoint 1: Description, experimental formulation, performance analysis, and initial proposal
+## [Checkpoint 1](https://github.com/ChaoticLizard/CS317_2016_base/wiki/Checkpoint-1): Description, experimental formulation, performance analysis, and initial proposal
 > In your first project checkpoint, you will write a document describing the application you are studying, with initial proposals of which parts of the application you will focus your performance improvements on. Your proposal should include a description of the methodology you use to measure the performance of the program, and empirical evidence for your choice of which part of the application to focus on.  
 >   
 >  The due date for this first checkpoint is October 31st, 2016 (2spooky)
