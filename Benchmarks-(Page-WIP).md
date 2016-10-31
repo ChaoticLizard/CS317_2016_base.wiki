@@ -26,9 +26,12 @@ This page of the wiki so far will be very rough until we hash out what exactly w
 Here is where we should compile various potential benchmarking methods that we may use to actually measure the performance of this program.
 
 Apparently we can use gprof, and this is covered in section 6.1 of the readme  
+---
 > 6.1: Profiling
 >  
-> Simulations take time and identifying performance bottlenecks can save you days of simulation time. We have spent a good amount of time optimizing the program but it can always be faster and any modifications may introduce their own overhead or decrease the performance of existing features. Therefore, compiling a program on Linux with profiling mode on (see Section 1) causes an execution of the program to produce a "gmon.out" file. This file, when analyzed with gprof, reveals how long the program spends in each function, among other things. This is a useful method for identifying performance bottlenecks that can then be optimized. To analyze the file with gprof, call ` gprof simulation gmon.out X ` , where simulation is the simulation executable and X is the file to write the profile information to.
+> Simulations take time and identifying performance bottlenecks can save you days of simulation time. We have spent a good amount of time optimizing the program but it can always be faster and any modifications may introduce their own overhead or decrease the performance of existing features. Therefore, compiling a program on Linux with profiling mode on (see Section 1) causes an execution of the program to produce a "gmon.out" file. This file, when analyzed with gprof, reveals how long the program spends in each function, among other things. This is a useful method for identifying performance bottlenecks that can then be optimized. To analyze the file with gprof, call ` gprof simulation gmon.out X ` , where simulation is the simulation executable and X is the file to write the profile information to.  
+---
+>  (note, that the command we're using is ` gprof simulation gmon.out > profile.txt `  
   
 
 ♪~ ᕕ(ᐛ)ᕗ (I have no clue what's going on)
