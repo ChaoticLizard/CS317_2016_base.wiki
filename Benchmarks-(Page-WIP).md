@@ -13,6 +13,14 @@ This page of the wiki so far will be very rough until we hash out what exactly w
 > `./simulation -x 50 -w 10 -y 4 -i set151113.params -s 1000 -M 6 -V 600 -Y 600 -Z 600 -r gradient1.txt -u perturb.txt -t -D output -L 1 `  
 > However, when I did look at the results, I was not really sure what I was looking at, nor did it seem to pass any tests. It also did take a fair while to actually compile, but I did not run a timer or whatnot, so I'm unsure exactly how long it'll take, and whether or not it's "unreasonably long" in what John's checkpoint 1's standards are. - Eric 
   
+### Update: like, 15 minutes later  
+> So, after chatting briefly with some of the other group, it turns out scons is our savior.
+> In order to compile using scons, you just need to navigate to the simulation directory and type in the following:  
+> `scons`  
+> However, this will compile without profiling enabled, BUT we can enable profiling(?) easily  
+> `scons profiling=1`  
+> We will need to continue working on this after class today    
+  
 ### Benchmarking Methods:  
 
 Here is where we should compile various potential benchmarking methods that we may use to actually measure the performance of this program.
