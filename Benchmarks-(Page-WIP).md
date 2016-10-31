@@ -1,0 +1,20 @@
+### So long story short this is going to be the page where we keep our information regarding developing the benchmarks and stuff, in addition to including various commands for actually running the program    
+  
+This page of the wiki so far will be very rough until we hash out what exactly we're going to be doing.
+
+> The following command is what John Stratton had sent us in an email on October 27th, 2016.  
+> However, please note that with the current version of the program we have, this line will not run  
+>    
+> `./simulation -x 50 -w 10 -y 4 -i set151113.params -s 1000 -M 6 -V 600 -Y 600 -Z 600 -Q 600 -r gradient1.txt -u perturb.txt -t -D output -L 1 ` 
+>   
+> The reason for this is the fact that in this current version of code that we have, the parameter ` -Q ` currently does not have any role or function, so attempting to run this will result in an error.  
+>    
+> I have successfully run this code, without any benchmarking as follows:  
+> `./simulation -x 50 -w 10 -y 4 -i set151113.params -s 1000 -M 6 -V 600 -Y 600 -Z 600 -r gradient1.txt -u perturb.txt -t -D output -L 1 `  
+> However, when I did look at the results, I was not really sure what I was looking at, nor did it seem to pass any tests. It also did take a fair while to actually compile, but I did not run a timer or whatnot, so I'm unsure exactly how long it'll take, and whether or not it's "unreasonably long" in what John's checkpoint 1's standards are. - Eric 
+  
+### Benchmarking Methods:  
+
+Here is where we should compile various potential benchmarking methods that we may use to actually measure the performance of this program.
+
+♪~ ᕕ(ᐛ)ᕗ (I have no clue what's going on)
