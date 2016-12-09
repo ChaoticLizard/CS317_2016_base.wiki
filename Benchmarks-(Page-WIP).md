@@ -34,4 +34,6 @@ Apparently we can use gprof, and this is covered in section 6.1 of the readme
 >  (note, that the command we're using is ` gprof simulation gmon.out > profile.txt `  
   
 
-♪~ ᕕ(ᐛ)ᕗ (I have no clue what's going on)
+♪~ ᕕ(ᐛ)ᕗ (I have no clue what's going on)  
+  
+update december 9th 2016 ♪~ ᕕ(ᐛ)ᕗ i have more of an idea that's going on
